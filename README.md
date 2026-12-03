@@ -7,6 +7,12 @@ Author: James C. Kerr. Prepared with the assistance of Claude (Anthropic).
 
 Archived on Zenodo: https://doi.org/10.5281/zenodo.24768494 (v1.0).
 
+## Looking for the separate Φ₇ project?
+
+The four OEIS Lean files below are not the Φ₇ formalization. Its source is archived with the [Lean arithmetic-to-chart preprint](https://doi.org/10.5281/zenodo.24769092): [download all 63 candidate modules and verification scripts](https://zenodo.org/records/24769092/files/phi7-lean-artifact-v0.1.0-alpha.zip?download=1).
+
+Read [Φ₇ source, theorem scope, and reproduction instructions](PHI7_SOURCE_AND_SCOPE.md) for the exact theorem names and evidence. The companion [number-theory paper](https://doi.org/10.5281/zenodo.24769074) is a **proof candidate**. The formalized reduction does **not** prove its final power-saving counting bound or the abc conjecture.
+
 ## Contents
 
 - `comments.md`: 85 comments on OEIS entries. Each proves a conjecture stated in the entry, gives a
