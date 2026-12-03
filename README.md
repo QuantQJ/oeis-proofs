@@ -5,6 +5,8 @@ and one new sequence.
 
 Author: James C. Kerr. Prepared with the assistance of Claude (Anthropic).
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24768494 (v1.0).
+
 ## Contents
 
 - `comments.md`: 85 comments on OEIS entries. Each proves a conjecture stated in the entry, gives a
