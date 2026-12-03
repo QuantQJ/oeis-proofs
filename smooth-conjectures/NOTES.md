@@ -43,6 +43,30 @@ which gives a(n) for n <= 25 and all terms of both sequences with greatest prime
  U4. m(r) > 10^r/r for every r >= 26.  (Parts 26..62, 63..260, >= 230 of the proof of (i).)
  U5. a(n) < 10^n/n for n <= 25, n != 4; the closest case is n = 8 (ratio 0.949).
 
+## Lean reduction of the Hasler tail
+
+[Hasler.lean](../lean/Hasler.lean) states (H) as a proposition. It proves that the
+worker's original tail statement is equivalent to checking pairs with all these properties:
+
+- The cutoff prime is p ≥ 101 and k(k+1) is p-smooth.
+- Either p = 101 or p divides k(k+1).
+- The smaller neighbor satisfies k > p³.
+
+For a fixed pair take the maximum of 101 and the largest prime factor of k(k+1).
+This is its first admissible cutoff on the tail. If the inequality holds there,
+it holds at every later prime because 10ⁿ/n increases with n ≥ 1.
+Bertrand's postulate gives p ≤ 2ⁿ at rank n. For n ≥ 26 one has n·8ⁿ < 10ⁿ by
+induction, so k ≤ p³ already implies the required strict inequality. These proofs
+apply to every tail rank. Bounding the remaining pairs uniformly is open.
+
+A replay over the 348,865 distinct pairs in the [200-smooth data](https://zenodo.org/records/18234089)
+factored each product and checked the strict integer inequality at the first tail cutoff.
+319,057 smaller neighbors exceeded the corresponding cutoff cubed. All passed. The
+largest ratio among those checks was attained at p = 103, n = 27 and
+k = 19316158377073923834000. This is a finite check on the listed pairs.
+The [rank-26 solver archive](https://github.com/kenatiod/A002072_Solver/blob/main/A002072_Solver_runs/smooth_r26.json)
+also records an explicit search cap and Pell cutoffs, so that run alone cannot establish maximality.
+
 ## Conditional on the completeness of the Zenodo list (10.5281/zenodo.18234089, pairs up to 199-smooth)
 
  Z1. a(n) < 10^n/n for 26 <= n <= 46.     Z2. m(r) > a(r) for 14 <= r <= 46.
