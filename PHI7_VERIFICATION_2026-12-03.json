@@ -1,0 +1,3069 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-12-03T05:55:01.290118+00:00",
+  "source_record": "https://doi.org/10.5281/zenodo.24769092",
+  "archive_sha256": "b9f29cf38857e5484a634764bbc893778a260409d6cee73bf67215b66a0ec08a",
+  "source_files_unchanged_from_published_archive": true,
+  "modules": 63,
+  "named_axiom_targets": 284,
+  "compiler_exit": 0,
+  "compiler": "Lean 4.35.0",
+  "mathlib_commit": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "dependency_scope": "Fresh candidate object directory; existing pinned official dependency cache reused; not a full Mathlib rebuild",
+  "main_endpoint": "CandidatePrimeSquareChartReduction.exists_uniform_prime_square_chart",
+  "final_counting_theorem_proved": false,
+  "arithmetic_parameter_checks": "Both archived scripts rerun: PASS; analytic/geometric validity not certified by these scripts",
+  "module_results": [
+    {
+      "module": "CandidateHomogeneous",
+      "sha256": "712a58879342a542eb45f36efa4ad707dfc87275064ebcb6a37cb8deef6ff14a",
+      "axiom_reports": 14,
+      "declarations": [
+        "CandidateHomogeneous.specializeFirst_totalDegree_le",
+        "CandidateHomogeneous.eval_specializeFirst",
+        "CandidateHomogeneous.specializeFirst_ne_zero",
+        "CandidateHomogeneous.specializeFirst_injective",
+        "CandidateHomogeneous.specializeFirst_eq_aeval",
+        "CandidateHomogeneous.specializeFirst",
+        "CandidateHomogeneous.specializeFirst_eq_zero_iff",
+        "CandidateHomogeneous.degree_card",
+        "CandidateHomogeneous.jet_multiplicity",
+        "CandidateHomogeneous.homogeneousEquiv",
+        "CandidateHomogeneous.homogeneousFiniteDimensional",
+        "CandidateHomogeneous.homogeneous_finrank",
+        "CandidateHomogeneous.finrank_W",
+        "CandidateHomogeneous.finrank_six_rows"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateDenominator",
+      "sha256": "6512ccb414c189bbbd1d573c9d0f047b5866bdd363de30b554ba8bd6d66fc755",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateDenominator.cleared_determinant",
+        "CandidateDenominator.nonzero_integer_abs",
+        "CandidateDenominator.determinant_lower_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateDimension",
+      "sha256": "4512f73518c9fa796f7cf39b6a6b14b6efb88ca7f736e9af3dabd98d83b24835",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateDimension.coordinate_injective",
+        "CandidateDimension.exists_nonzero_minor",
+        "CandidateDimension.candidate_nullity",
+        "CandidateDimension.candidate_auxiliaries",
+        "CandidateDimension.nonzero_minor_not_proportional",
+        "CandidateDimension.nonzero_minor_independent",
+        "CandidateDimension.candidate_independent_auxiliaries"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateArithmetic",
+      "sha256": "7ca8284b7b6a23a7bf29534343d2a3c1709c3b149c72fc57d3ce5bfb2c42912d",
+      "axiom_reports": 11,
+      "declarations": [
+        "CandidateArithmetic.coefficient_dimension",
+        "CandidateArithmetic.cutoff_covers",
+        "CandidateArithmetic.cutoff_boundary",
+        "CandidateArithmetic.count_below",
+        "CandidateArithmetic.boundary_capacity",
+        "CandidateArithmetic.weight_sum_scaled",
+        "CandidateArithmetic.determinant_margin",
+        "CandidateArithmetic.determinant_margin_positive",
+        "CandidateArithmetic.resultant_degree",
+        "CandidateArithmetic.cone_exponents",
+        "CandidateArithmetic.final_exponent"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateEvaluation",
+      "sha256": "592b2a33ff5b80370cb3fb7f1f3ae39172b6cb6142a8c04eace826ab65870d4f",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateEvaluation.coefficientEmbedding_injective",
+        "CandidateEvaluation.evaluationMap_apply",
+        "CandidateEvaluation.mem_kernel_iff"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCone",
+      "sha256": "6f7d970822af6bdad8f72b4af34591fd62a37e7d56db18f094557eddbc11888d",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateCone.candidate_cone_bound",
+        "CandidateCone.scale_exponent",
+        "CandidateCone.candidate_scale",
+        "CandidateCone.candidate_log_absorption",
+        "CandidateCone.cone_identity",
+        "CandidateCone.cone_large",
+        "CandidateCone.cone_small"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateTaylorFinite",
+      "sha256": "17a2f20e8f264a8a150ce94a3e2cdd1af07105695e67257d3c0f8d273bbd0d40",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateTaylorFinite.weighted_finite_det_bound",
+        "CandidateTaylorFinite.det_finite_jet_expansion",
+        "CandidateTaylorFinite.repeated_jet_det_zero",
+        "CandidateTaylorFinite.det_finite_jet_expansion_injective",
+        "CandidateTaylorFinite.det_zero_of_fewer_jets"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateMinors",
+      "sha256": "957f6cf7d1b90d080ffac49799fbc597efe99118aa6735688613b1ab37af2e6b",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateMinors.candidate_rank_bound",
+        "CandidateMinors.rank_lt_of_fewer_rows",
+        "CandidateMinors.eventually_zero_of_power_bounds",
+        "CandidateMinors.exists_independent_rows",
+        "CandidateMinors.exists_nonsingular_columns",
+        "CandidateMinors.exists_nonzero_minor_of_le_rank",
+        "CandidateMinors.rank_lt_of_minors_vanish"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateGrid",
+      "sha256": "b3c97b23bfcd5cd72f1327ac29eb10ad19a929c299063bc65e4158480ff5c87d",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateGrid.zeros_card_le_degree_bound",
+        "CandidateGrid.sum_slice_zeros_le",
+        "CandidateGrid.pad_card",
+        "CandidateGrid.zeros_card_equal",
+        "CandidateGrid.zeros_card_le"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateMultiplicityElementary",
+      "sha256": "ba047f2fe1c9a9e5eb553c774a0df71556c64c89a255953dd64528a5be21c6d6",
+      "axiom_reports": 6,
+      "declarations": [
+        "CandidateMultiplicityElementary.prime_factors_height_subpower",
+        "CandidateMultiplicityElementary.finite_product_bound",
+        "CandidateMultiplicityElementary.prime_factors_subpower",
+        "CandidateMultiplicityElementary.exponent_conversion",
+        "CandidateMultiplicityElementary.square_root_eq_or_neg",
+        "CandidateMultiplicityElementary.square_roots_card_le_two"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateTaylorPolynomial",
+      "sha256": "e9ba1c304fc0e386c0fe14dd928721fad6ef4026524e7d6850c59edd13b7db25",
+      "axiom_reports": 6,
+      "declarations": [
+        "CandidateTaylorPolynomial.partialSum_eq_sum_support",
+        "CandidateTaylorPolynomial.support_degree_lt",
+        "CandidateTaylorPolynomial.eval_diagonalPolynomial",
+        "CandidateTaylorPolynomial.diagonalPolynomial_totalDegree_le",
+        "CandidateTaylorPolynomial.eval_taylorPolynomial",
+        "CandidateTaylorPolynomial.taylorPolynomial_totalDegree_lt"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateUniformVanishing",
+      "sha256": "840f5c6a9d3b770d261d44443ae30bac750c60d4be261975e5ea417ffe497465",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateUniformVanishing.eventually_all_zero_of_power_bounds",
+        "CandidateUniformVanishing.eventually_rank_lt_of_uniform_minor_bounds",
+        "CandidateUniformVanishing.candidate_eventually_rank_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateAnalyticRemainder",
+      "sha256": "c4e1f43fd28a2d9729c62d3fcbaace9359f416748f22a90200ca51106ebe4b1b",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateAnalyticRemainder.weighted_box_remainder_norm",
+        "CandidateAnalyticRemainder.weighted_box_remainder"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateHomogeneousGrid",
+      "sha256": "9cb07a9d8297fe571d988924ffeffd3e7f003d8b8adbd94c693497647a5c3358",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateHomogeneousGrid.homogeneous_grid_sum",
+        "CandidateHomogeneousGrid.degree640_grid_sum"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateNormalization",
+      "sha256": "a05b23f8ca4fc516e7f681534a250627add54ee20c1f2ab893e5352a4257baa3",
+      "axiom_reports": 4,
+      "declarations": [
+        "CandidateNormalization.eval_homogeneous_scale",
+        "CandidateNormalization.evaluateRow_scale",
+        "CandidateNormalization.normalized_vanishing_iff",
+        "CandidateNormalization.normalized_kernel_eq"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateTaylorMatrix",
+      "sha256": "3f6bc138f507e74c48e7fc576176a95a14d1c29c1dca8ee877343062b0bf71a2",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateTaylorMatrix.evaluation_factorization",
+        "CandidateTaylorMatrix.monomial_bound",
+        "CandidateTaylorMatrix.polynomial_det_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateAuxiliaries",
+      "sha256": "12c89b9ed3252f450ba20c9ed28246a96609b1fb85a67487aa5b834c53d9086a",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateAuxiliaries.independent_auxiliaries",
+        "CandidateAuxiliaries.rowBasis",
+        "CandidateAuxiliaries.evaluationMatrix",
+        "CandidateAuxiliaries.evaluationMatrix_rank",
+        "CandidateAuxiliaries.independent_auxiliaries_of_minors"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateTarget",
+      "sha256": "e507fa3a274564ab33a859706fcd746698c834dafd54b1d93ac85165e9b9b6a2",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateTarget.phiSeven_pos",
+        "CandidateTarget.phiSeven_eq_cyclotomic_eval",
+        "CandidateTarget.mem_largePrimes"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateUniformAuxiliaries",
+      "sha256": "49e80df118ae3fba7619ae3c33c4d3751ec97a74e99fdf5dd0a5a8d7e8eb2f9b",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateUniformAuxiliaries.eventually_independent_auxiliaries"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateDeterminantPerturbation",
+      "sha256": "4524eb514c34629b5c6934c8d3e799541b4b0f0581e622f3e12f7c7e438a02ab",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateDeterminantPerturbation.exists_det_perturbation_constant"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateWeightSelection",
+      "sha256": "99f72988f736c044e389fc99f354aa0eb51d46cb248e0f8a154e976e7f19c947",
+      "axiom_reports": 12,
+      "declarations": [
+        "CandidateWeightSelection.any_exponent_selection_weight_unscaled",
+        "CandidateWeightSelection.jetToExponent_exponentToJet",
+        "CandidateWeightSelection.exponentToJet_injective",
+        "CandidateWeightSelection.exponentToJet_weight",
+        "CandidateWeightSelection.any_exponent_selection_weight",
+        "CandidateWeightSelection.any_jet_selection_weight_unscaled",
+        "CandidateWeightSelection.mem_cheapJets",
+        "CandidateWeightSelection.cheapJets_card",
+        "CandidateWeightSelection.cheapJets_weight_sum",
+        "CandidateWeightSelection.any_jet_selection_weight",
+        "CandidateWeightSelection.threshold_sum_lower_bound",
+        "CandidateWeightSelection.candidate_selection_weight"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCoefficientDenominators",
+      "sha256": "25b16a513df969493fe6e66b8fa64214771683d2133bb73ed2930a8f5fa61344",
+      "axiom_reports": 4,
+      "declarations": [
+        "CandidateCoefficientDenominators.row_basis_normalized_evaluation_denominator",
+        "CandidateCoefficientDenominators.common_evaluation_denominator",
+        "CandidateCoefficientDenominators.row_basis_coefficient_denominator",
+        "CandidateCoefficientDenominators.row_basis_evaluation_denominator"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateWeightedDeterminant",
+      "sha256": "9e58b16a986f7e18ea2a43a727c0502d1e8d7e68aba37e9f26ca577f521c48c5",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateWeightedDeterminant.indexed_weight_bound",
+        "CandidateWeightedDeterminant.candidate_polynomial_det_bound",
+        "CandidateWeightedDeterminant.candidate_partialSum_det_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateChartAuxiliaries",
+      "sha256": "5cb5c479be92184439c0bcbc7676d6a6b67f8eade424cefd93a4bb99c90763c2",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateChartAuxiliaries.original_auxiliaries_of_normalized_minors"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateProjectiveAuxiliaries",
+      "sha256": "6971e7de622d143e59ecfe71731062d1ddd5f9bad7058869cf0943f54522566e",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateProjectiveAuxiliaries.original_chart_auxiliaries_of_normalized_minors",
+        "CandidateProjectiveAuxiliaries.chartPoint_coordinate",
+        "CandidateProjectiveAuxiliaries.eval_chartPolynomialMap",
+        "CandidateProjectiveAuxiliaries.chartPolynomialMap_injective",
+        "CandidateProjectiveAuxiliaries.chartCoefficientEmbedding_injective",
+        "CandidateProjectiveAuxiliaries.independent_chart_auxiliaries",
+        "CandidateProjectiveAuxiliaries.independent_chart_auxiliaries_of_minors"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCompactDenominator",
+      "sha256": "f2c134ed2bb0a72cf9a790d6b907ee126cefb207e9584fd5462e049695bafb69",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateCompactDenominator.uniform_neighborhood_lower_bound",
+        "CandidateCompactDenominator.weighted_box_lower_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateRationalChartAnalytic",
+      "sha256": "4d659db6402af8d9cd2e92c2a065a8fb04060d798aa7f1fcc7f55fc6c9920b95",
+      "axiom_reports": 4,
+      "declarations": [
+        "CandidateRationalChartAnalytic.polynomial_eval_analytic",
+        "CandidateRationalChartAnalytic.polynomial_composition_analytic",
+        "CandidateRationalChartAnalytic.rational_chart_column_analytic",
+        "CandidateRationalChartAnalytic.rational_chart_column_has_series"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateLocalAnalyticDeterminant",
+      "sha256": "82f903f33d05ecf281a580bba3e6b9af933de6e42b686aaae210578865a6d507",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateLocalAnalyticDeterminant.fixed_center_analytic_det_bound",
+        "CandidateLocalAnalyticDeterminant.uniform_column_remainder"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidatePolynomialTranslation",
+      "sha256": "03f79f61e1808af0f8e6d0cb2c5fbd7765003c21ded51ed3b58dd31311982394",
+      "axiom_reports": 8,
+      "declarations": [
+        "CandidatePolynomialTranslation.eval_translate",
+        "CandidatePolynomialTranslation.continuous_coeff_translate",
+        "CandidatePolynomialTranslation.support_translate_subset",
+        "CandidatePolynomialTranslation.specialize_universalTranslate",
+        "CandidatePolynomialTranslation.coeff_translate",
+        "CandidatePolynomialTranslation.coeff_translate_eq_zero_of_not_mem",
+        "CandidatePolynomialTranslation.support_translate_subset_family",
+        "CandidatePolynomialTranslation.coeff_translate_eq_zero_of_not_mem_family"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCompactCoefficientDeterminant",
+      "sha256": "124894503fd1d48ba80a3d7c07e337ce42a4aaa5948c34970dd562653c3d6991",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateCompactCoefficientDeterminant.coefficientConstant_nonneg",
+        "CandidateCompactCoefficientDeterminant.continuous_coefficientConstant",
+        "CandidateCompactCoefficientDeterminant.coefficientConstant_bounded_on_compact",
+        "CandidateCompactCoefficientDeterminant.weighted_det_bound_on_compact",
+        "CandidateCompactCoefficientDeterminant.candidate_weighted_det_bound_on_compact"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateRationalDeterminant",
+      "sha256": "030ca2685d92bd84112cda5e9e1cb77930ee9f395134598f3634ef6af40abb67",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateRationalDeterminant.row_denominator_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateChartCenterTransfer",
+      "sha256": "6ac5725da27f0c02fc61ff76c0c48cf99de4f268d033d0722a09aed4cee386ad",
+      "axiom_reports": 6,
+      "declarations": [
+        "CandidateChartCenterTransfer.maximal_perturbation_lower_bound",
+        "CandidateChartCenterTransfer.isCompact_centerSet",
+        "CandidateChartCenterTransfer.eval_chartPolynomial_zero",
+        "CandidateChartCenterTransfer.denominator_lower_bound_on_centerSet",
+        "CandidateChartCenterTransfer.denominator_ne_zero_on_centerSet",
+        "CandidateChartCenterTransfer.mem_centerSet_of_maximal_perturbation"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateChartUniformSize",
+      "sha256": "dcad6eb75118293e1152f8157fc580650c9a8022c2d733b5e38931a0d12d1937",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateChartUniformSize.compact_vector_bounds",
+        "CandidateChartUniformSize.eventually_small_perturbation",
+        "CandidateChartUniformSize.compact_eventually_small_perturbation"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateFixedSupportEvaluation",
+      "sha256": "2c45f0a7594bc32d107f2dbf02d3963efc3fe70c4da6e6720ff6cc9dd9288922",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateFixedSupportEvaluation.factorization",
+        "CandidateFixedSupportEvaluation.support_weight_bound",
+        "CandidateFixedSupportEvaluation.monomial_box_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateChartArithmeticCoordinates",
+      "sha256": "048aa4d69181850f2fcebdd0c04c5de819ab0784d315bf46d955af32cc50321a",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateChartArithmeticCoordinates.coordinate_scalar",
+        "CandidateChartArithmeticCoordinates.maximal_chart_coordinate",
+        "CandidateChartArithmeticCoordinates.coordinate_ratio"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicChartFormulas",
+      "sha256": "211a60e700c4e73d0ef1f5d16f40cc323c6dd12c94abf4d9cbaa9dd9cc936b6f",
+      "axiom_reports": 10,
+      "declarations": [
+        "CandidateCyclotomicChartFormulas.square_mul_adjugate_square",
+        "CandidateCyclotomicChartFormulas.numerator_identity_of_mulVec",
+        "CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_P",
+        "CandidateCyclotomicChartFormulas.chartBeta_self",
+        "CandidateCyclotomicChartFormulas.adjugate_square_mul_square",
+        "CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_U",
+        "CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_V",
+        "CandidateCyclotomicChartFormulas.exists_eval_chartU_ne_zero",
+        "CandidateCyclotomicChartFormulas.eval_adjugate_square_basis",
+        "CandidateCyclotomicChartFormulas.evaluated_chart_numerator_identity"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicPowerBasis",
+      "sha256": "ac9e93b46a420f32bc364dc3a7c3805ec09f15da67af8e62170e3c3cd4ebf174",
+      "axiom_reports": 11,
+      "declarations": [
+        "CandidateCyclotomicPowerBasis.phi_monic",
+        "CandidateCyclotomicPowerBasis.phi_irreducible",
+        "CandidateCyclotomicPowerBasis.natDegree_phi",
+        "CandidateCyclotomicPowerBasis.powerBasis_dim",
+        "CandidateCyclotomicPowerBasis.powerBasis_gen",
+        "CandidateCyclotomicPowerBasis.basis_eq_pow",
+        "CandidateCyclotomicPowerBasis.phi_eq_sum",
+        "CandidateCyclotomicPowerBasis.zeta_sum_seven",
+        "CandidateCyclotomicPowerBasis.zeta_pow_six",
+        "CandidateCyclotomicPowerBasis.finrank_K",
+        "CandidateCyclotomicPowerBasis.numberField_K"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateUnitBalancing",
+      "sha256": "54b18f53f03cf8a6bdfd4682a0f0db7fec8d94b434f5972a0de03f2c2b490aa4",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateUnitBalancing.exists_unit_norm_le_mul",
+        "CandidateUnitBalancing.exists_unit_mixedEmbedding_norm_le_mul"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCompactPolynomialDeterminant",
+      "sha256": "c7a01d072d284b4c199fc9edcc9c892209ea81f8c0412d48a412a435786309d5",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateCompactPolynomialDeterminant.compact_polynomial_evaluation_det_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateEmbeddingCoefficientBound",
+      "sha256": "ce9fc2bf5c7edfa7efda9368f59c8167cbd924a7adb1b3b2e0f74876bb63e722",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateEmbeddingCoefficientBound.exists_coefficient_bound"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicChartEvaluation",
+      "sha256": "1a93b3d5fd4c9800e39c36da290638f58f2af9a19f738b56dc0e7ba00dfb2dc1",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateCyclotomicChartEvaluation.eval_chartBeta_congr",
+        "CandidateCyclotomicChartEvaluation.map_companion",
+        "CandidateCyclotomicChartEvaluation.eval_chartMatrix_congr",
+        "CandidateCyclotomicChartEvaluation.eval_chartU_congr",
+        "CandidateCyclotomicChartEvaluation.eval_chartV_congr",
+        "CandidateCyclotomicChartEvaluation.eval_chartP_reset",
+        "CandidateCyclotomicChartEvaluation.eval_chartNorm_congr"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidatePowerBasisMatrix",
+      "sha256": "8139d2f664fe88401db84d95fa3c3b91ff4c6a377dd477e251f08ef6540a9eaa",
+      "axiom_reports": 6,
+      "declarations": [
+        "CandidatePowerBasisMatrix.leftMulMatrix_generator",
+        "CandidatePowerBasisMatrix.leftMulMatrix_coordinates",
+        "CandidatePowerBasisMatrix.norm_eq_companion_det",
+        "CandidatePowerBasisMatrix.repr_one",
+        "CandidatePowerBasisMatrix.repr_generator",
+        "CandidatePowerBasisMatrix.arithmetic_matrix_equation"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCompactRationalDeterminant",
+      "sha256": "35c1724575df53c2b98d399c5a61b1f8f4b0835cc98dfc7e31d61c5b901d41db",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateCompactRationalDeterminant.rational_det_bound_on_compact"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateBalancedCoefficients",
+      "sha256": "ea3435f3d056e31e77052863f163180d0748fd10d7019b08427ec4656187e363",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateBalancedCoefficients.abs_norm_unit_mul",
+        "CandidateBalancedCoefficients.exists_unit_coefficient_bound",
+        "CandidateBalancedCoefficients.cyclotomic_seven_norm_p_coefficients"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateRationalChartCoordinates",
+      "sha256": "70821bcb6aa7f4d27eb7eed40f262ae710055f55d894e4af6fe92973a468708e",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateRationalChartCoordinates.map_companion",
+        "CandidateRationalChartCoordinates.map_coordinateMatrix",
+        "CandidateRationalChartCoordinates.evaluatedChartMatrix_eq",
+        "CandidateRationalChartCoordinates.center_zero",
+        "CandidateRationalChartCoordinates.eval_chartBeta_center",
+        "CandidateRationalChartCoordinates.matrix_at_center",
+        "CandidateRationalChartCoordinates.norm_at_center"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicSevenPID",
+      "sha256": "46e114355ab0230d42aaec87d3a46e4d9384c374909418a280be8575edee0b64",
+      "axiom_reports": 4,
+      "declarations": [
+        "CandidateCyclotomicSevenPID.orderOf_two_mod_seven",
+        "CandidateCyclotomicSevenPID.orderOf_three_mod_seven",
+        "CandidateCyclotomicSevenPID.minkowskiBound_lt_five",
+        "CandidateCyclotomicSevenPID.seven_pid"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicFieldStructure",
+      "sha256": "d54dba5befbc8b77da5d4d0048d363cff0e824c49f2666bf8bdef3541b91541b",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateCyclotomicFieldStructure.zeta_isPrimitiveRoot",
+        "CandidateCyclotomicFieldStructure.cyclotomicExtension",
+        "CandidateCyclotomicFieldStructure.totallyComplex",
+        "CandidateCyclotomicFieldStructure.real_places_zero",
+        "CandidateCyclotomicFieldStructure.complex_places_three",
+        "CandidateCyclotomicFieldStructure.discriminant_eq",
+        "CandidateCyclotomicFieldStructure.discriminant_natAbs"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCompactRationalSelections",
+      "sha256": "6050c1e4f5a9377b45ca346050e6622efee990258ba04b0212e7b49e044962d3",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateCompactRationalSelections.rational_det_bound_all_selections"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicIdealGenerator",
+      "sha256": "e4daa1cfa1857584d63baf4da02e92a8bfc8de5d9dfff5546fc9194a6f1b94f0",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateCyclotomicIdealGenerator.exists_generator_of_absNorm",
+        "CandidateCyclotomicIdealGenerator.exists_square_factor_of_span_le",
+        "CandidateCyclotomicIdealGenerator.exists_linear_square_factor"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicFieldReduction",
+      "sha256": "89e275544bc9b4aae7ac3f938e4fe2fef9c13d4b3f6cd4ceb39271b20b17b327",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateCyclotomicFieldReduction.multiplication_matrix",
+        "CandidateCyclotomicFieldReduction.field_norm_eq_det",
+        "CandidateCyclotomicFieldReduction.chart_norm_is_field_norm",
+        "CandidateCyclotomicFieldReduction.field_equation_to_coordinates",
+        "CandidateCyclotomicFieldReduction.field_equation_to_real_chart"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicPrimeIdeal",
+      "sha256": "b31787de80ce927d9b2b0c27f76da94de016f522211d3022e272e320a42ab2f9",
+      "axiom_reports": 12,
+      "declarations": [
+        "CandidateCyclotomicPrimeIdeal.integerPowerBasis_gen",
+        "CandidateCyclotomicPrimeIdeal.integerPowerBasis_minpoly",
+        "CandidateCyclotomicPrimeIdeal.residueMap_zeta",
+        "CandidateCyclotomicPrimeIdeal.residueMap_surjective",
+        "CandidateCyclotomicPrimeIdeal.primeIdeal_isPrime",
+        "CandidateCyclotomicPrimeIdeal.primeIdeal_isMaximal",
+        "CandidateCyclotomicPrimeIdeal.prime_mem_primeIdeal",
+        "CandidateCyclotomicPrimeIdeal.zeta_sub_int_mem_primeIdeal",
+        "CandidateCyclotomicPrimeIdeal.primeIdeal_absNorm",
+        "CandidateCyclotomicPrimeIdeal.exists_primeIdeal",
+        "CandidateCyclotomicPrimeIdeal.isRootMod_of_dvd",
+        "CandidateCyclotomicPrimeIdeal.exists_primeIdeal_of_dvd"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateHomogeneousRationalColumns",
+      "sha256": "906687466f096b77a97995c385653e8bdc982a60642b1f1cd306afd1399b2879",
+      "axiom_reports": 3,
+      "declarations": [
+        "CandidateHomogeneousRationalColumns.eval_homogeneous_scale",
+        "CandidateHomogeneousRationalColumns.homogeneous_ratio_column",
+        "CandidateHomogeneousRationalColumns.homogeneous_columns_det_bound_all_selections"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicSquareDivisibility",
+      "sha256": "d93b074d050d69f93556e7556d0ec1bdcb51cbe05fa2239949f6bfdee1ee5d12",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateCyclotomicSquareDivisibility.cyclotomic_eval",
+        "CandidateCyclotomicSquareDivisibility.taylor_identity",
+        "CandidateCyclotomicSquareDivisibility.derivative_relation",
+        "CandidateCyclotomicSquareDivisibility.derivative_coprime",
+        "CandidateCyclotomicSquareDivisibility.zeta_sub_int_mem_square"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicNormalizedReduction",
+      "sha256": "9dc82c0d5a8ae91717008ab38fe90fbf6f0335202128a44a965c72966a21b0e6",
+      "axiom_reports": 4,
+      "declarations": [
+        "CandidateCyclotomicNormalizedReduction.scalar_square_cancel",
+        "CandidateCyclotomicNormalizedReduction.normalized_factorization",
+        "CandidateCyclotomicNormalizedReduction.normalized_beta_coordinate",
+        "CandidateCyclotomicNormalizedReduction.normalized_field_equation_to_real_chart"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicBalancedFactorization",
+      "sha256": "130550a0b70f728b78c33fecca832ce48649f681afdb66971e138e6732a4454d",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateCyclotomicBalancedFactorization.unit_adjust_square",
+        "CandidateCyclotomicBalancedFactorization.exists_uniform_balanced_factorization"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicChartInstantiation",
+      "sha256": "1819df472fda9877c3a47f45305e38445a3371b98a6dd3d95a7ede25fc957a7e",
+      "axiom_reports": 7,
+      "declarations": [
+        "CandidateCyclotomicChartInstantiation.isCompact_normRegion",
+        "CandidateCyclotomicChartInstantiation.normRegion_zero",
+        "CandidateCyclotomicChartInstantiation.normRegion_norm_ne_zero",
+        "CandidateCyclotomicChartInstantiation.chartP_ne_zero_on_centers",
+        "CandidateCyclotomicChartInstantiation.cyclotomic_columns_det_bound",
+        "CandidateCyclotomicChartInstantiation.cyclotomic_center_transfer",
+        "CandidateCyclotomicChartInstantiation.cyclotomic_chart_instantiated"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicFreyFactorization",
+      "sha256": "4b265b2f34cb8e0bc33d31ce63a39537163b1e0b314b1ea1f90d5cbd9fc9fd6d",
+      "axiom_reports": 2,
+      "declarations": [
+        "CandidateCyclotomicFreyFactorization.exists_factorization",
+        "CandidateCyclotomicFreyFactorization.exists_uniform_balanced_factorization"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicUniformCharts",
+      "sha256": "fad57c13e9647484a0bd2d4625540f381ada34aa2a5c60a33af7dac629f79571",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateCyclotomicUniformCharts.cyclotomic_all_charts_uniform"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicArithmeticChartBridge",
+      "sha256": "4e8b6f376ee403eab51f23fd667eb81e686e134c0795252dda87009c61b755c3",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateCyclotomicArithmeticChartBridge.arithmetic_coordinate_ratio",
+        "CandidateCyclotomicArithmeticChartBridge.arithmetic_maximal_coordinate",
+        "CandidateCyclotomicArithmeticChartBridge.arithmetic_centers_admissible",
+        "CandidateCyclotomicArithmeticChartBridge.arithmetic_ratio_at_chart_point",
+        "CandidateCyclotomicArithmeticChartBridge.arithmetic_alpha_ratio_at_chart_point"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateBalancedNormRegion",
+      "sha256": "19a8767408851731719fd728fc726168373132310b522d5b17d17f2704911ab4",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateBalancedNormRegion.coords_smul",
+        "CandidateBalancedNormRegion.maximal_coordinate_ne_zero",
+        "CandidateBalancedNormRegion.center_mem_cube",
+        "CandidateBalancedNormRegion.abs_norm_inv_smul",
+        "CandidateBalancedNormRegion.balanced_center_mem_normRegion"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicArithmeticDeterminant",
+      "sha256": "8146ff8f445895cb517bd2c006de12efde075f7e008275cdc479e9946234a9bd",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidateCyclotomicArithmeticDeterminant.arithmetic_normalized_det_bound_all_charts"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidateCyclotomicArithmeticPoint",
+      "sha256": "b3c71799662f059c2721ac65be5e21989cf57b2080da6c26509bf27dd73c96a1",
+      "axiom_reports": 5,
+      "declarations": [
+        "CandidateCyclotomicArithmeticPoint.point_zero",
+        "CandidateCyclotomicArithmeticPoint.reset_point",
+        "CandidateCyclotomicArithmeticPoint.eval_beta_point",
+        "CandidateCyclotomicArithmeticPoint.norm_reset_point_ne_zero",
+        "CandidateCyclotomicArithmeticPoint.field_alpha_ratio_at_point"
+      ],
+      "compiler_exit": 0
+    },
+    {
+      "module": "CandidatePrimeSquareChartReduction",
+      "sha256": "181aebde89d123f74531832eddb48b084d8852098ca41fbdaf583aecd722f935",
+      "axiom_reports": 1,
+      "declarations": [
+        "CandidatePrimeSquareChartReduction.exists_uniform_prime_square_chart"
+      ],
+      "compiler_exit": 0
+    }
+  ],
+  "axiom_reports": [
+    {
+      "declaration": "CandidateHomogeneous.specializeFirst_totalDegree_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.eval_specializeFirst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.specializeFirst_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.specializeFirst_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.specializeFirst_eq_aeval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.specializeFirst",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.specializeFirst_eq_zero_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.degree_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.jet_multiplicity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.homogeneousEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.homogeneousFiniteDimensional",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.homogeneous_finrank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.finrank_W",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneous.finrank_six_rows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDenominator.cleared_determinant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDenominator.nonzero_integer_abs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDenominator.determinant_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.coordinate_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.exists_nonzero_minor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.candidate_nullity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.candidate_auxiliaries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.nonzero_minor_not_proportional",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.nonzero_minor_independent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDimension.candidate_independent_auxiliaries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.coefficient_dimension",
+      "axioms": []
+    },
+    {
+      "declaration": "CandidateArithmetic.cutoff_covers",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.cutoff_boundary",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.count_below",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.boundary_capacity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.weight_sum_scaled",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.determinant_margin",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.determinant_margin_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.resultant_degree",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.cone_exponents",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateArithmetic.final_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateEvaluation.coefficientEmbedding_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateEvaluation.evaluationMap_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateEvaluation.mem_kernel_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.candidate_cone_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.scale_exponent",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.candidate_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.candidate_log_absorption",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.cone_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.cone_large",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCone.cone_small",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorFinite.weighted_finite_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorFinite.det_finite_jet_expansion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorFinite.repeated_jet_det_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorFinite.det_finite_jet_expansion_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorFinite.det_zero_of_fewer_jets",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.candidate_rank_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.rank_lt_of_fewer_rows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.eventually_zero_of_power_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.exists_independent_rows",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.exists_nonsingular_columns",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.exists_nonzero_minor_of_le_rank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMinors.rank_lt_of_minors_vanish",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateGrid.zeros_card_le_degree_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateGrid.sum_slice_zeros_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateGrid.pad_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateGrid.zeros_card_equal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateGrid.zeros_card_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMultiplicityElementary.prime_factors_height_subpower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMultiplicityElementary.finite_product_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMultiplicityElementary.prime_factors_subpower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMultiplicityElementary.exponent_conversion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMultiplicityElementary.square_root_eq_or_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateMultiplicityElementary.square_roots_card_le_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorPolynomial.partialSum_eq_sum_support",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorPolynomial.support_degree_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorPolynomial.eval_diagonalPolynomial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorPolynomial.diagonalPolynomial_totalDegree_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorPolynomial.eval_taylorPolynomial",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorPolynomial.taylorPolynomial_totalDegree_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateUniformVanishing.eventually_all_zero_of_power_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateUniformVanishing.eventually_rank_lt_of_uniform_minor_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateUniformVanishing.candidate_eventually_rank_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAnalyticRemainder.weighted_box_remainder_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAnalyticRemainder.weighted_box_remainder",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneousGrid.homogeneous_grid_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneousGrid.degree640_grid_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateNormalization.eval_homogeneous_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateNormalization.evaluateRow_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateNormalization.normalized_vanishing_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateNormalization.normalized_kernel_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorMatrix.evaluation_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorMatrix.monomial_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTaylorMatrix.polynomial_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAuxiliaries.independent_auxiliaries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAuxiliaries.rowBasis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAuxiliaries.evaluationMatrix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAuxiliaries.evaluationMatrix_rank",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateAuxiliaries.independent_auxiliaries_of_minors",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTarget.phiSeven_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTarget.phiSeven_eq_cyclotomic_eval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateTarget.mem_largePrimes",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateUniformAuxiliaries.eventually_independent_auxiliaries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateDeterminantPerturbation.exists_det_perturbation_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.any_exponent_selection_weight_unscaled",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.jetToExponent_exponentToJet",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.exponentToJet_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.exponentToJet_weight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.any_exponent_selection_weight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.any_jet_selection_weight_unscaled",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.mem_cheapJets",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.cheapJets_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.cheapJets_weight_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.any_jet_selection_weight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.threshold_sum_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightSelection.candidate_selection_weight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCoefficientDenominators.row_basis_normalized_evaluation_denominator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCoefficientDenominators.common_evaluation_denominator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCoefficientDenominators.row_basis_coefficient_denominator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCoefficientDenominators.row_basis_evaluation_denominator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightedDeterminant.indexed_weight_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightedDeterminant.candidate_polynomial_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateWeightedDeterminant.candidate_partialSum_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartAuxiliaries.original_auxiliaries_of_normalized_minors",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.original_chart_auxiliaries_of_normalized_minors",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.chartPoint_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.eval_chartPolynomialMap",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.chartPolynomialMap_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.chartCoefficientEmbedding_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.independent_chart_auxiliaries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateProjectiveAuxiliaries.independent_chart_auxiliaries_of_minors",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactDenominator.uniform_neighborhood_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactDenominator.weighted_box_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartAnalytic.polynomial_eval_analytic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartAnalytic.polynomial_composition_analytic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartAnalytic.rational_chart_column_analytic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartAnalytic.rational_chart_column_has_series",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateLocalAnalyticDeterminant.fixed_center_analytic_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateLocalAnalyticDeterminant.uniform_column_remainder",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.eval_translate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.continuous_coeff_translate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.support_translate_subset",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.specialize_universalTranslate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.coeff_translate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.coeff_translate_eq_zero_of_not_mem",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.support_translate_subset_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePolynomialTranslation.coeff_translate_eq_zero_of_not_mem_family",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactCoefficientDeterminant.coefficientConstant_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactCoefficientDeterminant.continuous_coefficientConstant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactCoefficientDeterminant.coefficientConstant_bounded_on_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactCoefficientDeterminant.weighted_det_bound_on_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactCoefficientDeterminant.candidate_weighted_det_bound_on_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalDeterminant.row_denominator_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartCenterTransfer.maximal_perturbation_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartCenterTransfer.isCompact_centerSet",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartCenterTransfer.eval_chartPolynomial_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartCenterTransfer.denominator_lower_bound_on_centerSet",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartCenterTransfer.denominator_ne_zero_on_centerSet",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartCenterTransfer.mem_centerSet_of_maximal_perturbation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartUniformSize.compact_vector_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartUniformSize.eventually_small_perturbation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartUniformSize.compact_eventually_small_perturbation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateFixedSupportEvaluation.factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateFixedSupportEvaluation.support_weight_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateFixedSupportEvaluation.monomial_box_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartArithmeticCoordinates.coordinate_scalar",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartArithmeticCoordinates.maximal_chart_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateChartArithmeticCoordinates.coordinate_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.square_mul_adjugate_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.numerator_identity_of_mulVec",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_P",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.chartBeta_self",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.adjugate_square_mul_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_U",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.chartMatrix_square_mulVec_V",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.exists_eval_chartU_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.eval_adjugate_square_basis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartFormulas.evaluated_chart_numerator_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.phi_monic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.phi_irreducible",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.natDegree_phi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.powerBasis_dim",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.powerBasis_gen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.basis_eq_pow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.phi_eq_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.zeta_sum_seven",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.zeta_pow_six",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.finrank_K",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPowerBasis.numberField_K",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateUnitBalancing.exists_unit_norm_le_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateUnitBalancing.exists_unit_mixedEmbedding_norm_le_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactPolynomialDeterminant.compact_polynomial_evaluation_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateEmbeddingCoefficientBound.exists_coefficient_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.eval_chartBeta_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.map_companion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.eval_chartMatrix_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.eval_chartU_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.eval_chartV_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.eval_chartP_reset",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartEvaluation.eval_chartNorm_congr",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePowerBasisMatrix.leftMulMatrix_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePowerBasisMatrix.leftMulMatrix_coordinates",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePowerBasisMatrix.norm_eq_companion_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePowerBasisMatrix.repr_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePowerBasisMatrix.repr_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePowerBasisMatrix.arithmetic_matrix_equation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactRationalDeterminant.rational_det_bound_on_compact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedCoefficients.abs_norm_unit_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedCoefficients.exists_unit_coefficient_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedCoefficients.cyclotomic_seven_norm_p_coefficients",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.map_companion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.map_coordinateMatrix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.evaluatedChartMatrix_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.center_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.eval_chartBeta_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.matrix_at_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateRationalChartCoordinates.norm_at_center",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSevenPID.orderOf_two_mod_seven",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSevenPID.orderOf_three_mod_seven",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSevenPID.minkowskiBound_lt_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSevenPID.seven_pid",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.zeta_isPrimitiveRoot",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.cyclotomicExtension",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.totallyComplex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.real_places_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.complex_places_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.discriminant_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldStructure.discriminant_natAbs",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCompactRationalSelections.rational_det_bound_all_selections",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicIdealGenerator.exists_generator_of_absNorm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicIdealGenerator.exists_square_factor_of_span_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicIdealGenerator.exists_linear_square_factor",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldReduction.multiplication_matrix",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldReduction.field_norm_eq_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldReduction.chart_norm_is_field_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldReduction.field_equation_to_coordinates",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFieldReduction.field_equation_to_real_chart",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.integerPowerBasis_gen",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.integerPowerBasis_minpoly",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.residueMap_zeta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.residueMap_surjective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.primeIdeal_isPrime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.primeIdeal_isMaximal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.prime_mem_primeIdeal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.zeta_sub_int_mem_primeIdeal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.primeIdeal_absNorm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.exists_primeIdeal",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.isRootMod_of_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicPrimeIdeal.exists_primeIdeal_of_dvd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneousRationalColumns.eval_homogeneous_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneousRationalColumns.homogeneous_ratio_column",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateHomogeneousRationalColumns.homogeneous_columns_det_bound_all_selections",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSquareDivisibility.cyclotomic_eval",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSquareDivisibility.taylor_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSquareDivisibility.derivative_relation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSquareDivisibility.derivative_coprime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicSquareDivisibility.zeta_sub_int_mem_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicNormalizedReduction.scalar_square_cancel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicNormalizedReduction.normalized_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicNormalizedReduction.normalized_beta_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicNormalizedReduction.normalized_field_equation_to_real_chart",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicBalancedFactorization.unit_adjust_square",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicBalancedFactorization.exists_uniform_balanced_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.isCompact_normRegion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.normRegion_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.normRegion_norm_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.chartP_ne_zero_on_centers",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.cyclotomic_columns_det_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.cyclotomic_center_transfer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicChartInstantiation.cyclotomic_chart_instantiated",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFreyFactorization.exists_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicFreyFactorization.exists_uniform_balanced_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicUniformCharts.cyclotomic_all_charts_uniform",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticChartBridge.arithmetic_coordinate_ratio",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticChartBridge.arithmetic_maximal_coordinate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticChartBridge.arithmetic_centers_admissible",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticChartBridge.arithmetic_ratio_at_chart_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticChartBridge.arithmetic_alpha_ratio_at_chart_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedNormRegion.coords_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedNormRegion.maximal_coordinate_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedNormRegion.center_mem_cube",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedNormRegion.abs_norm_inv_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateBalancedNormRegion.balanced_center_mem_normRegion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticDeterminant.arithmetic_normalized_det_bound_all_charts",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticPoint.point_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticPoint.reset_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticPoint.eval_beta_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticPoint.norm_reset_point_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidateCyclotomicArithmeticPoint.field_alpha_ratio_at_point",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "CandidatePrimeSquareChartReduction.exists_uniform_prime_square_chart",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  ]
+}
