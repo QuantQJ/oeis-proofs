@@ -1,0 +1,17 @@
+name = "oeisLeanVerified"
+defaultTargets = ["Statements", "Proofs", "Verify"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Statements"
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+[[lean_lib]]
+name = "Verify"

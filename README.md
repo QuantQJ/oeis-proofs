@@ -41,6 +41,14 @@ Read [Φ₇ source, theorem scope, and reproduction instructions](PHI7_SOURCE_AN
   packages for OEIS entries, with their programs and certificates.
 - `lean/Hasler.lean`: a reduction of the tail of Hasler's bound for A002072.
 
+## Lean project with isolated statements
+
+`lean-verified/` is a separate Lake project (Lean 4.35.0, Mathlib only) with Lean proofs for 24 OEIS
+entries: 18 proved in full and 6 in part, one of the six under an explicit hypothesis. Its
+`Statements.lean` holds the definitions and statements without proofs, `Verify.lean` proves each of
+them from the files in `Proofs/`, and `lean-verified/README.md` lists entry by entry what is proved
+and what is not.
+
 ## Running
 
 PARI/GP: `gp -q < checks/check7.gp`. Python 3 (mpmath for `check9.py`): `python3 checks/check8.py`.

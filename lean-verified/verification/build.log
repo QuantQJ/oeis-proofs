@@ -1,0 +1,557 @@
+$ lean --version
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+$ lake build   (clean: .lake/build removed first; Mathlib taken prebuilt from .lake/packages)
+⚠ [9047/9086] Built Proofs.A308247W6 (4.7s)
+warning: Proofs/A308247W6.lean: imports `Mathlib.Data.Nat.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9048/9086] Built Proofs.A308247W1 (7.2s)
+warning: Proofs/A308247W1.lean: imports `Mathlib.Data.Nat.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9049/9086] Built Proofs.A308247W2 (7.3s)
+warning: Proofs/A308247W2.lean: imports `Mathlib.Data.Nat.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9050/9086] Built Proofs.A308247W3 (7.7s)
+warning: Proofs/A308247W3.lean: imports `Mathlib.Data.Nat.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9051/9086] Built Proofs.A308247W4 (7.7s)
+warning: Proofs/A308247W4.lean: imports `Mathlib.Data.Nat.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9052/9086] Built Proofs.A308247W5 (7.7s)
+warning: Proofs/A308247W5.lean: imports `Mathlib.Data.Nat.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9053/9086] Built Proofs.A023887 (29s)
+warning: Proofs/A023887.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A023887.lean:147:0: 'A023887.yanev_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A023887.lean:148:0: 'A023887.yanev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A023887.lean:149:0: 'A023887.yanev_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A023887.lean:150:0: 'A023887.a_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9054/9086] Built Proofs.A372864 (29s)
+warning: Proofs/A372864.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/A372864.lean:38:8: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hpq.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/A372864.lean:44:8: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hpq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Proofs/A372864.lean:108:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Proofs/A372864.lean:168:15: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/A372864.lean:207:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Proofs/A372864.lean:221:6: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+warning: Proofs/A372864.lean:247:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+info: Proofs/A372864.lean:293:0: 'A372864.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A372864.lean:294:0: 'A372864.infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9055/9086] Built Proofs.A085640 (30s)
+warning: Proofs/A085640.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A085640.lean:220:0: 'A085640.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A085640.lean:221:0: 'A085640.dvd_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9056/9086] Built Proofs.A396911 (30s)
+warning: Proofs/A396911.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A396911.lean:212:0: 'A396911.no_ties' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A396911.lean:213:0: 'A396911.no_ties_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A396911.lean:214:0: 'A396911.nearest_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9057/9086] Built Proofs.A264745 (30s)
+warning: Proofs/A264745.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A264745.lean:233:0: 'A264745.row_rec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A264745.lean:234:0: 'A264745.row_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A264745.lean:235:0: 'A264745.row_gf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A264745.lean:236:0: 'A264745.row_gf_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A264745.lean:237:0: 'A264745.printed_form_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9058/9086] Built Proofs.A400252 (31s)
+warning: Proofs/A400252.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/A400252.lean:23:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Proofs/A400252.lean:56:34: `Nat.infinite_setOf_prime` has been deprecated: Use `Nat.infinite_setOfPred_prime` instead
+
+Hint: Replace the deprecated name:
+  Nat.infinite_setOfP̲r̲e̲d̲_prime
+warning: Proofs/A400252.lean:96:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A400252.lean:100:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A400252.lean:109:4: `Finsupp.finset_sum_apply` has been deprecated: Use `Finsupp.finsetSum_apply` instead
+
+Hint: Replace the deprecated name:
+  Finsupp.finset_̵s̵S̲um_apply
+info: Proofs/A400252.lean:464:0: 'A400252.a_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A400252.lean:465:0: 'A400252.records' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9059/9086] Built Proofs.A372297 (31s)
+warning: Proofs/A372297.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/A372297.lean:50:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:58:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:63:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:66:49: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:94:55: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:123:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:139:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:143:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:143:49: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:144:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:144:42: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:146:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:146:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:147:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:147:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:166:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:166:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:174:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:174:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:179:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:200:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:200:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:215:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:215:66: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:236:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:236:66: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:260:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:260:26: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:343:47: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:343:66: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:352:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:352:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:361:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A372297.lean:367:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A372297.lean:367:26: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: Proofs/A372297.lean:436:0: 'A372297.B_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A372297.lean:437:0: 'A372297.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A372297.lean:438:0: 'A372297.a_eq_self_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A372297.lean:439:0: 'A372297.Crit.minFac' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9060/9086] Built Proofs.A394429 (28s)
+warning: Proofs/A394429.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A394429.lean:200:0: 'A394429.exactPeriod7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394429.lean:220:0: 'A394429.exactPeriod8' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394429.lean:240:0: 'A394429.exactPeriod9' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394429.lean:260:0: 'A394429.exactPeriod10' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394429.lean:280:0: 'A394429.exactPeriod11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394429.lean:300:0: 'A394429.exactPeriod12' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9061/9086] Built Proofs.A193679 (32s)
+warning: Proofs/A193679.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A193679.lean:575:0: 'A193679.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A193679.lean:576:0: 'A193679.main_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A193679.lean:577:0: 'A193679.log_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9062/9086] Built Proofs.A057081 (26s)
+warning: Proofs/A057081.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A057081.lean:389:0: 'A057081.finite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A057081.lean:390:0: 'A057081.infinite_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A057081.lean:391:0: 'A057081.bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A057081.lean:392:0: 'A057081.a_eq_chebyshev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A057081.lean:393:0: 'A057081.seven_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9063/9086] Built Proofs.C4Common (26s)
+warning: Proofs/C4Common.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/C4Common.lean:215:0: 'OEISCommon.egf_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/C4Common.lean:216:0: 'OEISCommon.egf_periodic_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9064/9086] Built Proofs.A000531 (28s)
+warning: Proofs/A000531.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A000531.lean:260:0: 'A000531.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A000531.lean:261:0: 'A000531.printed_form_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9065/9086] Built Proofs.A190314 (30s)
+warning: Proofs/A190314.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A190314.lean:249:0: 'A190314.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A190314.lean:250:0: 'A190314.F_eq_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9066/9086] Built Proofs.NegPell (33s)
+warning: Proofs/NegPell.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9067/9086] Built Proofs.A174169 (26s)
+warning: Proofs/A174169.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/A174169.lean:48:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A174169.lean:48:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A174169.lean:50:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: Proofs/A174169.lean:99:0: 'MotzkinTransform.gf_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A174169.lean:100:0: 'A174169.gf' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9068/9086] Built Proofs.A164661 (27s)
+warning: Proofs/A164661.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/A164661.lean:45:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:48:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:48:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:51:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:51:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:128:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:128:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:131:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:135:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:135:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:135:60: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:138:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:142:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:142:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:145:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:149:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:149:41: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:149:60: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:151:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:190:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:190:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:203:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:203:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:203:62: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Proofs/A164661.lean:208:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:208:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:208:62: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:223:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Proofs/A164661.lean:223:43: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: Proofs/A164661.lean:241:0: 'A164661.integral_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A164661.lean:242:0: 'A164661.den_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A164661.lean:243:0: 'A164661.lcm_denominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9069/9086] Built Proofs.C2Common (27s)
+warning: Proofs/C2Common.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [9070/9086] Built Proofs.A394725 (27s)
+warning: Proofs/A394725.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A394725.lean:167:0: 'A394725.twentyTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394725.lean:168:0: 'A394725.eighty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A394725.lean:169:0: 'A394725.incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9071/9086] Built Statements (27s)
+warning: Statements.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statements.lean:500:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [9073/9086] Built Proofs.A004123 (25s)
+info: Proofs/A004123.lean:95:0: 'OEISCommon.egf_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A004123.lean:96:0: 'OEISCommon.lam_dvd_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A004123.lean:97:0: 'A004123.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A004123.lean:98:0: 'A004123.periodic_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9074/9086] Built Proofs.NegPellPoly (24s)
+ℹ [9075/9086] Built Proofs.A399491 (26s)
+info: Proofs/A399491.lean:163:0: 'A399491.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399491.lean:164:0: 'A399491.exists_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399491.lean:165:0: 'A399491.isSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399491.lean:166:0: 'NegPell.exists_odd_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399491.lean:167:0: 'NegPell.exists_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399491.lean:168:0: 'A399491.a_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9076/9086] Built Proofs.NegPellClass (26s)
+⚠ [9077/9086] Built Proofs.A308247 (36s)
+warning: Proofs/A308247.lean: imports `Mathlib.NumberTheory.SmoothNumbers` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Proofs/A308247.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A308247.lean:219:0: 'A308247.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9078/9086] Built Proofs.A174171 (19s)
+info: Proofs/A174171.lean:39:0: 'A174171.gf' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9079/9086] Built Proofs.A191107 (19s)
+info: Proofs/A191107.lean:86:0: 'C2.A191107_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A191107.lean:87:0: 'C2.A191107_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A191107.lean:88:0: 'C2.A191107_eq_three_mul_A005836_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A191107.lean:89:0: 'C2.A191107_munn' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9080/9086] Built Proofs.A055246 (20s)
+info: Proofs/A055246.lean:297:0: 'C2.A055246_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A055246.lean:298:0: 'C2.A055246_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A055246.lean:299:0: 'C2.cantorErased_eq_map_a055246' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A055246.lean:300:0: 'C2.A055246_cantor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9081/9086] Built Proofs.A301921 (19s)
+info: Proofs/A301921.lean:160:0: 'A301921.exists_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A301921.lean:161:0: 'A301921.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A301921.lean:162:0: 'A301921.periodic_totient' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9082/9086] Built Proofs.A399755 (18s)
+warning: Proofs/A399755.lean:211:25: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: Proofs/A399755.lean:300:0: 'A399755.class_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399755.lean:301:0: 'A399755.one_lt_class_count_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399755.lean:302:0: 'A399755.exists_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399755.lean:303:0: 'A399755.dvd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399755.lean:304:0: 'A399755.term_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Proofs/A399755.lean:305:0: 'NegPell.P_eq_sinh' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9083/9086] Built Proofs.A395621 (54s)
+warning: Proofs/A395621.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Proofs/A395621.lean:235:0: 'A395621.unique_challenger' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9085/9086] Built Verify (17s)
+info: Verify.lean:42:0: 'A023887_yanev' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:46:0: 'A023887_yanevDiagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:60:0: 'A264745_rowGF' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:66:0: 'A264745_printedFormFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:72:0: 'A394725_incomparable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:101:0: 'A057081_nameLine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:107:0: 'A057081_bala' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:113:0: 'A057081_finiteSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:119:0: 'A057081_infiniteSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:173:0: 'A191107_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:179:0: 'A191107_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:185:0: 'A055246_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:191:0: 'A055246_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:197:0: 'A055246_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:203:0: 'A000531_jeffery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:207:0: 'A000531_printedFormIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:213:0: 'A193679_logFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:217:0: 'A193679_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:223:0: 'A190314_seriesIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:247:0: 'A399491_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:252:0: 'A399491_existsExponent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:257:0: 'A399491_upperBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:264:0: 'A399755_classCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:269:0: 'A399755_existsData' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:275:0: 'A399755_pEqSinh' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:282:0: 'A399755_termIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:298:0: 'A372297_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:304:0: 'A372297_fixedPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:309:0: 'A372297_critMeaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+warning: Verify.lean:322:47: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Verify.lean:322:58: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: Verify.lean:351:0: 'A400252_records' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:357:0: 'A164661_integralsRational' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:361:0: 'A164661_lcmDenominators' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:367:0: 'A085640_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:371:0: 'A085640_dvdOfOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:377:0: 'A174169_gf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:381:0: 'A174171_gf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:388:0: 'Bala_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:393:0: 'Bala_generalTotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:404:0: 'A004123_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:409:0: 'A004123_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:421:0: 'A301921_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:428:0: 'A301921_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:435:0: 'A394429_lengths7To12' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:442:0: 'A395621_uniqueChallenger' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:449:0: 'A372864_twoPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:453:0: 'A372864_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:459:0: 'A308247_lowerBound7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:465:0: 'A396911_noTies' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Verify.lean:469:0: 'A396911_noTiesCoords' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9086 jobs).
+exit code: 0
