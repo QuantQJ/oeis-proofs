@@ -37,6 +37,10 @@ Read [Φ₇ source, theorem scope, and reproduction instructions](PHI7_SOURCE_AN
   - `Counterexamples.lean`: the counterexamples for A298211, A067873 and A055040.
 - `checks/`: numerical checks (PARI/GP and Python) for the items in `comments.md`.
 
+- `2026-12-04-submission-index.md` and the `A39…`, `A40…`, `PIGAME-return-indices` directories: fifteen further proof
+  packages for OEIS entries, with their programs and certificates.
+- `lean/Hasler.lean`: a reduction of the tail of Hasler's bound for A002072.
+
 ## Running
 
 PARI/GP: `gp -q < checks/check7.gp`. Python 3 (mpmath for `check9.py`): `python3 checks/check8.py`.

@@ -1,0 +1,9 @@
+# A decimal cycle of exact length 12, and infinitely many copies
+
+For the map in [A394429](https://oeis.org/A394429), take E=89136975081, D=74668225967, T=10^E and x=(115593297145 T+491607337242)/D. The successive last digits are 686666684846. Every point has first digit 1 and the orbit closes after twelve steps.
+
+Here is a proof using only small integer calculations. Encode each point by its integer coefficients (L,C), so its value is (L T+C)/D. At a phase with last digit b, the original digit-deletion formula is (x−T)+b(x−b)/10. The next pair of coefficients is therefore ((10+b)L/10−D, ((10+b)C−b²D)/10). The accompanying checker verifies exact division at each step. At each phase D≤L<2D and 0≤C<T, so the first digit is 1. Evaluating L T+C modulo 10D gives bD at every phase, establishing integrality and the prescribed last digit. The coefficients return to their initial values. No nontrivial rotation fixes the digit word, so no earlier step returns to x.
+
+Since D is coprime to 10, take h to be the multiplicative order of 10 modulo D. Every exponent E+jh for j≥0 gives the same residue modulo D, and every such power of ten is zero modulo 10. Consequently all twelve congruences hold modulo 10D for each new exponent. The bounds on the first digit persist, and different exponents give different decimal lengths. Thus there are infinitely many distinct cycles of exact length 12.
+
+Run python3 check_period_12.py for the direct twelve-step check. The earlier rotation-based verifier gives an independent calculation of the coefficients from the digit word: python3 -B -c 'import verify; verify.check("686666684846",89136975081)'. This is a local extension of the earlier 7–11 certificates using Bělohoubek's digit-prescription method. A search for the sequence, a twelve-cycle and the witness located no earlier publication of this certificate.

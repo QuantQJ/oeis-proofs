@@ -1,0 +1,47 @@
+{
+  "timestamp_utc": "2026-12-04T16:45:48.277677+00:00",
+  "origin": "December 3 seventh-totient-record archive. This replay promotes an existing result to the submission queue.",
+  "source_archive_sha256": "4edbca8d12dde3fcb391823de9ce7ad5003d1f976f7f9b87c7ad950ab5bb0b01",
+  "source_manifest_sha256": "44191efe68ace0aa72cc857408a25b57c110160f241f27319a7e21845c5ac125",
+  "manifest_files_matched": 10,
+  "input_interval": "387383296 < a ≤ 575651577856",
+  "exact_input": 575651577856,
+  "least_preimage": 1177105133055,
+  "rational_ratio": "4580175615/2239889408",
+  "prior_ledger": "2026-12-04T164251Z-package-replay.json",
+  "prior_ledger_sha256": "a3ded95397a5eb339a7be1a4e3fe1beff2f2e1057ec3e554762e209159660b6d",
+  "inventory": {
+    "original_packages": 15,
+    "related_hold": 1,
+    "verified_existing_replacement": 1,
+    "editorial_candidates": 15,
+    "distinct_packages_examined": 16,
+    "newly_discovered_in_this_audit": 0
+  },
+  "replay": [
+    {
+      "command": "gp -s 768M -fq verify_record.gp",
+      "exit": 0,
+      "compared_to": "seventh.log",
+      "sha256": "9bc2725111093c069eb0becdcf3a4269ee64f42175cd8e5d20a300d8ef4ca699"
+    },
+    {
+      "command": "python3 first-six.py",
+      "exit": 0,
+      "compared_to": "first-six.log",
+      "sha256": "abb1d7a09cc6c60e487b64a926c706badd9c89bf99fe6b69218d85c1ad399a7c"
+    },
+    {
+      "command": "c++ -std=c++17 -O3 census.cpp -o census && FULL_DP=1 python3 high.py 15 39",
+      "exit": 0,
+      "compared_to": "independent-high.log",
+      "sha256": "f755fd29391644824d3c47a1f38cadc95dc68925361d5237b2f7be43c78af765"
+    },
+    {
+      "command": "lake env lean RecordPrefix.lean (Kerr Lean 4.35 / mathlib environment)",
+      "exit": 0,
+      "compared_to": "lean-prefix.log",
+      "sha256": "de15075962c168198193ede7c12dd8d551e76492b96ebb2b4024e90e33177dfb"
+    }
+  ]
+}

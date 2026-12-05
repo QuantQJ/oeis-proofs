@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "sources": {
+    "ProperNeighborSquares.v": "39cf3449bb421d7015da9652867c05dce4ac5f459ac5aab420ee11a6e996d3de"
+  },
+  "replay": [
+    {
+      "command": [
+        "rocq",
+        "compile",
+        "ProperNeighborSquares.v"
+      ],
+      "exit": 0,
+      "stdout": "Closed under the global context\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "rocqchk",
+        "-silent",
+        "ProperNeighborSquares"
+      ],
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

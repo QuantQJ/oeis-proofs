@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-04",
+  "verify": "Independent finite check through 19683; full proof in README.md",
+  "source_sha256": "9696ab408d63ba3f83b26d3ba3b3b078d068d6ff9419dfb834729b53c0de8a5b",
+  "exit": 0,
+  "stdout": "checked 19683 defining-product valuations. Strict records: [1, 2, 4, 8, 16, 27, 32, 64, 81, 128, 243, 256, 512, 729, 1024, 2048, 2187, 4096, 6561, 8192, 16384, 19683]\n"
+}

@@ -1,0 +1,11 @@
+# The least odd entry of OEIS A401272
+
+**Answer.** Bernard Schott's least odd entry is **118965**, attained at index **239**. Ivan N. Ianakiev's published upper bound is 159075 at index 277. [Problem and earlier bound](https://oeis.org/A401272)
+
+Let u₁,u₂,… be the increasing abundant numbers, and set Sⱼ=u₁+…+uⱼ. The minimum sum of j distinct abundant integers is Sⱼ. Here S₂₃₉=118943. Replacing 968 among those 239 summands by 990 gives 118965, and its divisor sum is 239616. Moreover S₂₄₀=119921. It therefore suffices to determine the minima through index 239 and exclude every smaller odd minimum there.
+
+**Finite certificate.** For t candidate summands define the j-th bitset to encode by bit e that the first t summands have a subset of size j and total Sⱼ+e. Initially only bit zero for j=0 is set. On adding uₜ, copy the old bits and append those of cardinality j−1 shifted left by uₜ−uⱼ. Update j in descending order. This is the include/exclude decomposition, since Sⱼ−Sⱼ₋₁=uⱼ. All shifts are nonnegative when j≤t. Bits above 2048 can be discarded without affecting lower bits. An input uₜ exceeding uⱼ+2048 cannot participate in that cardinality's window; the other j−1 summands already have total at least Sⱼ₋₁. Scan the bits in increasing order for an abundant attained total. The checker requires a result within its window for every relevant cardinality. The exact odd minima through the published upper bound, indexed by cardinality, are (239,118965), (242,121905), (246,125895), (255,135135), (267,148005), (269,150255), (270,151305), (275,156975), (277,159075).
+
+An independent checker tests the abundance of each candidate by summing divisor pairs and tries every possible largest summand recursively. Lower bounds are the minimum sum of the remaining cardinality, and upper bounds are the sum of the largest available summands. It obtains the same answer without the shifted bitsets or divisor sieve.
+
+Run `python3 verify.py` and `python3 check_backward.py` in this folder. Both require only the standard library. In the public source inspected on December 4, 2026, Schott's question remained explicit. Searches for the sequence, the previous bound and the value 118965 in OEIS-linked sources, open proof repositories and the local proof archive found no earlier answer. This establishes the numerical answer independently of publication priority.
