@@ -9,7 +9,7 @@ rev = "v4.35.0"
 [[lean_lib]]
 name = "OeisProofs"
 srcDir = "lean"
-roots = ["A354672", "A069187", "A343260", "ThreeLimit", "Counterexamples"]
+roots = ["A354672", "A069187", "A343260", "ThreeLimit", "Counterexamples", "Smooth139.PellReduction", "Smooth139.CertificateLemma", "Smooth139.Completeness", "Smooth139.LogEnclosure", "Smooth139.CertificateCheck", "Smooth139.CertificateData", "Smooth139.CertificateChain","Smooth139.Stormer","Smooth139.PellTable","Smooth139.SmallPrimeSets"]
 
 [[lean_lib]]
 name = "PellIndex"
