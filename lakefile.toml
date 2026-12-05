@@ -9,4 +9,4 @@ rev = "v4.35.0"
 [[lean_lib]]
 name = "OeisProofs"
 srcDir = "lean"
-roots = ["A354672", "A069187", "A343260", "ThreeLimit", "Counterexamples"]
+roots = ["A354672", "A069187", "A343260", "ThreeLimit", "Counterexamples", "Smooth139.PellReduction"]
