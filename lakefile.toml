@@ -1,5 +1,5 @@
 name = "oeisProofs"
-defaultTargets = ["OeisProofs"]
+defaultTargets = ["OeisProofs", "PellIndex"]
 
 [[require]]
 name = "mathlib"
@@ -10,3 +10,8 @@ rev = "v4.35.0"
 name = "OeisProofs"
 srcDir = "lean"
 roots = ["A354672", "A069187", "A343260", "ThreeLimit", "Counterexamples"]
+
+[[lean_lib]]
+name = "PellIndex"
+srcDir = "lean"
+globs = ["PellIndex.+"]
