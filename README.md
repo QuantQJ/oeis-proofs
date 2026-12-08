@@ -54,6 +54,11 @@ and what is not.
 PARI/GP: `gp -q < checks/check7.gp`. Python 3 (mpmath for `check9.py`): `python3 checks/check8.py`.
 Lean: Lean 4.35.0 with Mathlib, `lake env lean lean/A343260.lean`. C programs: `clang -O3`; see the PROOF.md files.
 
+## Feedback
+
+- If you know an earlier statement, proof or formalization of a result here, please [open an issue](https://github.com/QuantQJ/oeis-proofs/issues/new) with the reference.
+- Reports of an error, a gap in a proof, or a statement that does not say what this README claims are welcome the same way.
+
 ## License
 
 Apache-2.0.
